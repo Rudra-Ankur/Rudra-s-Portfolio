@@ -1,9 +1,8 @@
-// Edit this file to change what the site shows. No component code needed.
 export const profile = {
   name: "Rudra Ankur",
   email: "rudraankur7@gmail.com",
   github: "https://github.com/Rudra-Ankur",
-  linkedin: "https://www.linkedin.com/in/YOUR-LINKEDIN-ID", // TODO: replace
+  linkedin: "https://www.linkedin.com/in/rudra-ankur-75661b409/",
   resume: import.meta.env.BASE_URL + "Rudra_Ankur_Resume.docx",
 };
 
