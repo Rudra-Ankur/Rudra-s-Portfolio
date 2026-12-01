@@ -1,7 +1,7 @@
 // The text shown when the "About me" container is opened.
 export const about = {
   intro:
-    "I'm a first-year B.Tech Computer Science and Engineering student at DES Pune University. I like building small tools that do one job well, and I'm learning React by building this site.",
+    "I'm a first-year B.Tech Computer Science and Engineering student at DES Pune University. I like building tools which help in automating tasks, and I'm also interested in AI and machine learning.",
   facts: [
     ["Studying", "B.Tech, Computer Science and Engineering, DES Pune University (2026 to present)"],
     ["Based in", "Pune, Maharashtra"],
