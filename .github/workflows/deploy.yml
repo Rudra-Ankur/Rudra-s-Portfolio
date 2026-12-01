@@ -14,10 +14,11 @@ permissions:
 
 jobs:
   build-and-deploy:
+    runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
@@ -40,9 +41,10 @@ jobs:
         with:
           enablement: true
 
-      - name: Upload build
+      - name: Upload build artifact
         uses: actions/upload-pages-artifact@v4
         with:
+          name: github-pages
           path: ./dist
 
       - name: Deploy
